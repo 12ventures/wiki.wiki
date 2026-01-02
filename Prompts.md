@@ -4,6 +4,14 @@ This section contains reusable prompt templates used throughout the system.
 
 ---
 
+## 📚 Prompt Categories
+
+- [Image Generation](Prompts---Image-Generation)
+- Text / Code Generation
+- Evaluation & QA
+- System / Agent Prompts
+
+
 ## 📐 Prompt Template (Use This Format)
 
 Copy this template when adding new prompts:
